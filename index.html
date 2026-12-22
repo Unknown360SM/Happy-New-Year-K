@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡Mi mensaje secreto de Año Nuevo!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <canvas id="fireworks"></canvas>
+
+    <main class="card is-countdown" id="main-card">
+    <div class="deco-star star-tl" aria-hidden="true">✦</div>
+    <div class="deco-star star-tr" aria-hidden="true">✧</div>
+    <div class="deco-star star-bl" aria-hidden="true">✧</div>
+    <div class="deco-star star-br" aria-hidden="true">✦</div>
+
+    <!-- Countdown View -->
+    <section id="countdown-view">
+      <p class="subtitle" id="countdown-subtitle"></p>
+      <h1 class="script-title">
+        <span class="title-text" id="countdown-title-text"></span>
+        <span class="title-emoji" id="countdown-title-emoji" aria-hidden="true"></span>
+      </h1>
+      <p class="intro" id="countdown-intro"></p>
+
+      <div class="countdown">
+        <div class="time-unit">
+          <div class="flip-card" data-unit="days">
+            <div class="flip-half top static-top"><span class="digit">00</span></div>
+            <div class="flip-half bottom static-bottom"><span class="digit">00</span></div>
+            <div class="flip-half top flap-top"><span class="digit">00</span></div>
+            <div class="flip-half bottom flap-bottom"><span class="digit">00</span></div>
+          </div>
+          <span class="label">Días</span>
+        </div>
+
+        <div class="time-unit">
+          <div class="flip-card" data-unit="hours">
+            <div class="flip-half top static-top"><span class="digit">00</span></div>
+            <div class="flip-half bottom static-bottom"><span class="digit">00</span></div>
+            <div class="flip-half top flap-top"><span class="digit">00</span></div>
+            <div class="flip-half bottom flap-bottom"><span class="digit">00</span></div>
+          </div>
+          <span class="label">Horas</span>
+        </div>
+
+        <div class="time-unit">
+          <div class="flip-card" data-unit="minutes">
+            <div class="flip-half top static-top"><span class="digit">00</span></div>
+            <div class="flip-half bottom static-bottom"><span class="digit">00</span></div>
+            <div class="flip-half top flap-top"><span class="digit">00</span></div>
+            <div class="flip-half bottom flap-bottom"><span class="digit">00</span></div>
+          </div>
+          <span class="label">Min</span>
+        </div>
+
+        <div class="time-unit">
+          <div class="flip-card" data-unit="seconds">
+            <div class="flip-half top static-top"><span class="digit">00</span></div>
+            <div class="flip-half bottom static-bottom"><span class="digit">00</span></div>
+            <div class="flip-half top flap-top"><span class="digit">00</span></div>
+            <div class="flip-half bottom flap-bottom"><span class="digit">00</span></div>
+          </div>
+          <span class="label">Seg</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Celebration View -->
+    <section id="celebration-view" class="celebration">
+      <p class="subtitle" id="celebration-subtitle"></p>
+      <h1 class="script-title">
+        <span class="title-text" id="celebration-title-text"></span>
+        <span class="title-emoji" id="celebration-title-emoji" aria-hidden="true"></span>
+      </h1>
+      <p class="dedication" id="celebration-message"></p>
+      <p class="signature-label" id="celebration-signature-label"></p>
+      <p class="signature" id="celebration-signature"></p>
+      <p class="tap-note" id="celebration-tap-note"></p>
+    </section>
+  </main>
+
+    <div class="floating-controls">
+        <button id="sound-btn" class="hidden" type="button" title="Activar o desactivar sonido">🔊 Sonido</button>
+        <button id="last-minute-btn" type="button">Último minuto</button>
+        <button id="preview-btn" type="button">Vista previa</button>
+    </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
